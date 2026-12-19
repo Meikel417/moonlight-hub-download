@@ -1,2 +1,3 @@
-# moonlight-hub-download
-Download: signierte App-Dateien und version.json
+# Moonlight Hub - Download
+
+Lizenz: GPL-3.0, Quellcode auf Anfrage.
